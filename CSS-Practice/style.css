@@ -1,0 +1,22 @@
+/**body {
+    background-color: #ffa500;
+}*/
+
+/* ID/Element Selector */
+/*p {
+    background-color: #ffff00;
+    color: #df1414;
+}*/
+
+/*Class Selector*/
+.line1 {
+    background-color: #ffa500;
+}
+
+.line2 {
+    background-color: #ffc0cb;
+}
+
+#line3 {
+    background-color: #ffff00;
+}
